@@ -6,8 +6,8 @@ Bem-vindo(a) à Wiki do nosso projeto RST-Br
 
 Este espaço destina-se à sistematização, documentação e divulgação
 de conhecimentos, recursos linguístico-computacionais, protocolos
-metodológicos e manuais de anotação desenvolvidos no âmbito do
-grupo de pesquisa FORMAS, da Universidade Federal da Bahia (UFBA).
+metodológicos e manuais de anotação desenvolvidos no âmbito do nosso
+grupo interinstitucional de pesquisa.
 
 A Wiki constitui um ambiente colaborativo e em permanente construção,
 alimentado pelas investigações desenvolvidas pelos pesquisadores
@@ -35,6 +35,11 @@ taxonomias e demais recursos desenvolvidos pelo grupo.
 Universidade Federal da Bahia (UFBA)
 Universidade Federal do Pará (UFPA)
 Universidade Federal de Sergipe (UFS)
+
+
+## Suporte financeiro
+
+xxxxxx
 
 ---
 
